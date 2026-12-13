@@ -19,7 +19,6 @@ An end-to-end Reinforcement Learning project that implements a **Deep Q-Network 
 - [Running the Project](#-running-the-project)
 - [Hyperparameter Configuration](#-hyperparameter-configuration)
 - [Training and Evaluation](#-training-and-evaluation)
-- [Results](#-results)
 - [Challenges and Learnings](#-challenges-and-learnings)
 - [Future Improvements](#-future-improvements)
 - [Author](#-author)
@@ -233,7 +232,6 @@ As training progresses, epsilon decays towards a minimum value, allowing the age
 ReinforceFlappyBird/
 │
 ├── runs/
-│   ├── flappybirdv0.log
 │   └── flappybirdv0.pt
 │
 ├── agent.py
@@ -442,5 +440,3 @@ B.Tech Computer Science and Engineering
 Interested in Artificial Intelligence, Machine Learning, Deep Learning and Reinforcement Learning.
 
 ---
-
-\<p align="center">   \<b>If you found this project interesting, consider giving the repository a ⭐!\</b> \</p>
