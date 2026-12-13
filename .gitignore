@@ -3,3 +3,4 @@ __pycache__
 .ipynb_checkpoints
 Untitled.ipynb
 .vscode
+runs/flappybirdv0.pt
